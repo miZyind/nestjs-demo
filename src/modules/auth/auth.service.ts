@@ -1,7 +1,7 @@
 import type { Role } from '#entities/user.entity';
 import { AuthError } from '#modules/auth/auth.constant';
 import type { LogInDTO } from '#modules/auth/dtos/log-in.dto';
-import type { LogInResponse } from '#modules/auth/responses/log-in.response';
+import { LogInResponse } from '#modules/auth/responses/log-in.response';
 import { UserService } from '#modules/user/user.service';
 import { BadRequestException, Injectable, Logger } from '@nestjs/common';
 import { JwtService } from '@nestjs/jwt';
@@ -35,7 +35,7 @@ export class AuthService {
 
       this.logger.debug(`User [${email}] logged in`);
 
-      return { token };
+      return Object.assign(new LogInResponse(), { token });
     }
 
     throw new BadRequestException(AuthError.InvalidLoginCredentials);
