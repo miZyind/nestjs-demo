@@ -2,7 +2,7 @@
 
 [![Docker](https://img.shields.io/badge/docker-2496ed?style=for-the-badge&logo=docker&logoColor=fff)](https://www.docker.com)
 [![NodeJS](https://img.shields.io/node/v/nestjs-xion?style=for-the-badge&label=&color=339933&logo=node.js&logoColor=fff)](https://nodejs.org)
-[![Yarn](https://img.shields.io/badge/-=1.22.22-2c8ebb?style=for-the-badge&label=&logo=yarn&logoColor=fff)](https://classic.yarnpkg.com)
+[![NPM](https://img.shields.io/badge/->=11-cb3837?style=for-the-badge&label=&logo=npm&logoColor=fff)](https://www.npmjs.com)
 [![MySQL](https://img.shields.io/badge/->=9-4479a1?style=for-the-badge&label=&logo=mysql&logoColor=fff)](https://www.mysql.com)
 [![NestJS](https://img.shields.io/github/package-json/dependency-version/mizyind/nestjs-demo/@nestjs/core?style=for-the-badge&label=&color=e0234e&logo=nestjs&logoColor=fff)](https://nestjs.com)
 [![TypeScript](https://img.shields.io/github/package-json/dependency-version/mizyind/nestjs-demo/dev/typescript?style=for-the-badge&label=&color=007acc&logo=typescript&logoColor=fff)](https://www.typescriptlang.org)
@@ -50,24 +50,24 @@ Run development environment:
 
 ```bash
 # Install packages
-$ yarn
+$ npm install
 # Up docker compose environment
 $ docker-compose up
 # Setup dotenv variables
 $ cp .env.example .env
 # Launch app
-$ yarn dev
+$ npm run dev
 ```
 
 Build & Run production environment:
 
 ```bash
 # Install packages
-$ yarn
+$ npm install
 # Build project
-$ yarn build
-# Launch app through Yarn
-$ yarn start
+$ npm run build
+# Launch app through NPM
+$ npm start
 # Launch app through Node
 $ node dist/main.js
 ```
